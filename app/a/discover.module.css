@@ -1,0 +1,307 @@
+/* Sizes and spacing follow the Figma "Venue-first discovery" frame (node 1:128) */
+
+.page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px 20px;
+}
+
+/* ---------- Intro ---------- */
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.screenLabel {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.headline {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.subtitle {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Location and distance ---------- */
+
+.locationBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+.locationText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.city {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.locationHint {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.distancePill {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 10px;
+  background: var(--color-accent-soft);
+  border-radius: var(--radius-button);
+  color: var(--color-accent);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Invisible but covers the whole pill, so a tap anywhere on it opens the picker */
+.hiddenSelect {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* ---------- Chips ---------- */
+
+.chipRow,
+.chipWrap {
+  display: flex;
+  gap: 7px;
+}
+
+.chipWrap {
+  flex-wrap: wrap;
+}
+
+.chip,
+.chipActive {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.chipActive {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.cuisinePanel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.panelTitle {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.textButton {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+/* ---------- Results ---------- */
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.steps {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 12px;
+  background: var(--color-accent-soft);
+  border-radius: var(--radius-button);
+  font-size: 12px;
+}
+
+.stepCurrent {
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.stepNext {
+  color: var(--color-text-muted);
+}
+
+.sectionTitle {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.resultCount {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--color-text-muted);
+}
+
+.emptyResults {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 32px 16px;
+  background: var(--color-surface);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-card);
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.reassurance {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  padding: 2px 6px 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Venue card ---------- */
+
+.venueCard {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+.atmosphere {
+  position: relative;
+  height: 180px;
+}
+
+.moodLabel {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  padding: 6px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-page);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.saveButton,
+.saveButtonOn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-pill);
+  background: var(--color-page);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Saved state: terracotta circle so the change is obvious after a tap */
+.saveButtonOn {
+  background: var(--color-accent);
+}
+
+.saveButtonOn img {
+  filter: brightness(0) invert(1);
+}
+
+.venueDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+}
+
+.nameRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.venueName {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: 20px;
+}
+
+.metaText {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.venueDescription {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.soundNote {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.chooseButton {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: var(--radius-button);
+  background: var(--color-accent);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+}

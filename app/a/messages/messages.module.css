@@ -1,0 +1,387 @@
+/* Follows the Figma "Messages · Sofia" frame (63:527) and "Conversation request · Inline responses" (63:1911) */
+
+/* ---------- Conversation list ---------- */
+
+.listPage {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px 20px;
+}
+
+.screenLabel {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+.rowPhoto {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  font-size: 20px;
+}
+
+.rowText {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rowTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rowName {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* One line only, cut off with "…", like most messaging apps */
+.rowPreview {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pill {
+  padding: 2px 8px;
+  border-radius: 20px;
+  background: var(--color-accent-soft);
+  color: #a3493d;
+  font-size: 10px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+/* ---------- Conversation ---------- */
+
+.conversationHeader {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  height: 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  background: var(--color-page);
+}
+
+.backLink {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.headerHint {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.conversationBody {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 12px 20px 20px;
+}
+
+.profileCard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+  background: var(--color-surface);
+  border: 1px solid #e9e3dc;
+  border-radius: var(--radius-card);
+}
+
+.profileTop {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.profilePhoto {
+  width: 80px;
+  height: 92px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.profileText {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.profileName {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.profileBio {
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--color-text-muted);
+}
+
+.linkButton,
+.linkButtonCentered {
+  font-size: 13px;
+  font-weight: 600;
+  color: #a3493d;
+  text-align: left;
+  min-height: 32px;
+}
+
+.linkButtonCentered {
+  text-align: center;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detailLabel,
+.invitationLabel {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #a3493d;
+}
+
+.invitationLabel {
+  color: var(--color-text-muted);
+}
+
+.detailText {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+  margin-bottom: 6px;
+}
+
+/* ---------- Request card ---------- */
+
+.requestPanel,
+.suggestForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.divider {
+  height: 1px;
+  background: #e9e3dc;
+}
+
+.requestToggle {
+  height: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.requestToggleLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: #a3493d;
+}
+
+.requestVenue {
+  font-family: var(--font-heading);
+  font-size: 16px;
+}
+
+.requestWhen,
+.panelNote {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+.outcomeGood {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #3f7a4f;
+}
+
+.invitationBox {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px;
+  background: var(--color-page);
+  border: 1px solid #e9e3dc;
+  border-radius: 10px;
+}
+
+.invitationText {
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.formTitle {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.primaryButton,
+.outlineButton {
+  height: 44px;
+  border-radius: var(--radius-button);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.primaryButton {
+  background: var(--color-accent);
+  color: #ffffff;
+}
+
+.primaryButton:disabled {
+  background: #e8e2dc;
+  color: var(--color-text-muted);
+  cursor: default;
+}
+
+.outlineButton {
+  border: 1px solid var(--color-accent);
+  color: var(--color-accent);
+  background: var(--color-surface);
+}
+
+/* ---------- Chat ---------- */
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dayLabel {
+  text-align: center;
+  font-size: 10px;
+  color: var(--color-text-muted);
+}
+
+.chatHint {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.bubbleRow,
+.bubbleRowMine {
+  display: flex;
+}
+
+.bubbleRowMine {
+  justify-content: flex-end;
+}
+
+.bubble,
+.bubbleMine {
+  max-width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px;
+  border: 1px solid #e9e3dc;
+  border-radius: 14px;
+  background: var(--color-surface);
+}
+
+.bubbleMine {
+  background: var(--color-accent-soft);
+}
+
+.bubbleMeta {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.bubbleText {
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+/* ---------- Message box ---------- */
+
+.composer {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 20px 16px;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+}
+
+.composerRow {
+  display: flex;
+  gap: 8px;
+}
+
+.composerInput {
+  flex: 1;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid #ddd5cc;
+  border-radius: 10px;
+  background: var(--color-page);
+  font: inherit;
+  font-size: 13px;
+  color: var(--color-text);
+}
+
+.composerInput:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.composerSend {
+  width: 60px;
+  height: 44px;
+  border-radius: var(--radius-button);
+  background: var(--color-accent);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.composerSend:disabled {
+  background: #e8e2dc;
+  color: var(--color-text-muted);
+  cursor: default;
+}
+
+.composerHint {
+  font-size: 10px;
+  color: var(--color-text-muted);
+}

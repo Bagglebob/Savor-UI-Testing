@@ -1,34 +1,24 @@
+/* Colours taken from the Figma "Venue-first discovery" frame */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  --color-page: #faf8f5;        /* cream app background */
+  --color-surface: #ffffff;     /* cards and bottom navigation */
+  --color-muted-surface: #f5f2ea; /* small labels and the list/map toggle */
+  --color-accent: #c56455;      /* terracotta buttons, active chips, active tab */
+  --color-accent-soft: #faf0ee; /* pale pink behind accent text */
+  --color-text: #2a2621;        /* main text */
+  --color-text-muted: #7a746e;  /* secondary text */
+  --color-border: #eae5de;      /* card and chip outlines */
+  --color-outside-phone: #e9e4dc; /* page colour around the phone column on a laptop */
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+  --font-body: var(--font-outfit), system-ui, sans-serif;
+  --font-heading: var(--font-serif), Georgia, serif;
 
-html {
-  height: 100%;
-}
+  --radius-card: 16px;
+  --radius-button: 8px;
+  --radius-pill: 100px;
 
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
-}
-
-body {
-  min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  /* Figma frames are 393px wide (iPhone width); a little extra allows larger phones */
+  --phone-max-width: 430px;
 }
 
 * {
@@ -37,13 +27,36 @@ body {
   margin: 0;
 }
 
+body {
+  background: var(--color-outside-phone);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* The app is phone-only: on a laptop it stays a centred phone-width column */
+.phone {
+  max-width: var(--phone-max-width);
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--color-page);
+  display: flex;
+  flex-direction: column;
+}
+
 a {
   color: inherit;
   text-decoration: none;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+img {
+  display: block;
 }

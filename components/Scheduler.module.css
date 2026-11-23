@@ -1,0 +1,119 @@
+/* Calendar and time slots, from the Figma "Request calendar" and "Request time" frames */
+
+.calendar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background: var(--color-page);
+  border: 1px solid #ddd5cc;
+  border-radius: 10px;
+}
+
+.monthRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 36px;
+}
+
+.monthName {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.monthArrow {
+  width: 32px;
+  height: 36px;
+  font-size: 22px;
+  color: #a3493d;
+}
+
+.monthArrow:disabled {
+  color: #c3bbb2;
+  cursor: default;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px 3px;
+}
+
+.weekday {
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: var(--color-text-muted);
+}
+
+.day,
+.daySelected {
+  height: 32px;
+  border-radius: 7px;
+  font-size: 12px;
+}
+
+/* Past dates: greyed out like in Figma, and not tappable */
+.day:disabled {
+  color: #b7afa5;
+  cursor: default;
+}
+
+.daySelected {
+  background: var(--color-accent);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.selectedDate {
+  font-size: 12px;
+  font-weight: 600;
+  color: #a3493d;
+}
+
+.timeBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fieldLabel {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.timeGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.time,
+.timeSelected {
+  height: 36px;
+  border-radius: var(--radius-button);
+  border: 1px solid #ddd5cc;
+  background: var(--color-surface);
+  font-size: 12px;
+}
+
+.timeSelected {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.time:disabled,
+.timeSelected:disabled {
+  cursor: default;
+  opacity: 0.7;
+}
+
+.hint {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}

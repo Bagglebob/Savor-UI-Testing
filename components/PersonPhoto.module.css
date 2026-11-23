@@ -1,0 +1,13 @@
+.photo {
+  object-fit: cover;
+}
+
+.initial {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e7c9bf, #c56455);
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 28px;
+}
